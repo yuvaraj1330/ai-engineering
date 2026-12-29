@@ -1,0 +1,156 @@
+order_id,order_date,customer_id,product,category,quantity,unit_price,discount_pct,total,payment_method,status
+5062,01 Jun 2025,C210,Running Shoes,Clothing,4,91.46,0,365.84,PayPal,Delivered
+5121,2025-09-29,C226,Desk Lamp,Furniture,2,31.89,5,$60.59,UPI,Shipped
+5108,2025-08-25,C235,Pen Set,Stationery,1,11.05,10,9.94,PayPal,Cancelled
+5006,2025-01-21,C240,Jacket,Clothing,4,113.79,0,455.16,PayPal,Delivered
+5136,2025-11-15,C213,Office Chair,Furniture,5,176.99,0,884.95,UPI,Delivered
+5053,2025-05-16,C237,Desk Lamp,Furniture,3,35.01,,99.78,UPI,Cancelled
+5114,14 Sep 2025,C222,Bookshelf,Furniture,5,111.45,10,$501.52,,Delivered
+5110,2025-08-27,C214,Pen Set,Stationery,3,12.23,20,29.35,UPI,Delivered
+5016,2025-02-13,C216,Running Shoes,Clothing,5,87.68,0,438.4,UPI,Delivered
+5113,2025-09-13,C234,Notebook,Stationery,2,3.85,0,7.7,PayPal,Shipped
+5140,2025-11-30,C201,Desk Lamp,FURNITURE,3,32.21,5,$91.80,UPI,DELIVERED
+5078,2025-07-03,C226,Phone Case,Electronics,3,15.17,0,45.51,UPI,DELIVERED
+5086,2025-07-17,C203,Pen Set,Stationery,4,12.73,20,40.74,Card,Delivered
+5060,2025-05-31,C202,Pen Set,Stationery,4,12.02,5,45.68,Card,Returned
+5009,2025-01-27,C217,Phone Case,electronics,3,15.68,0,47.04,UPI,delivered
+5032,2025-03-24,C240,Phone Case,electronics,1,16.18,0,16.18,PayPal,Cancelled
+5017,2025-02-16,C238,Bookshelf,furniture,2,127.91,0,255.82,,Delivered
+5070,2025-06-17,C220,Bookshelf,Furniture,5,117.54,10,528.93,UPI,Delivered
+5098,2025-08-04,C231,Pen Set,Stationery,3,11.79,0,35.37,UPI,Delivered
+5106,20 Aug 2025,C224,Running Shoes,Clothing,1,94.43,10,84.99,UPI,Delivered
+5092,2025-07-26,C214,Running Shoes,Clothing,3,95.34,0,286.02,PayPal,Shipped
+5001,02 Jan 2025,C221,Laptop,Electronics,5,905.47,10,4074.62,UPI,Delivered
+5038,2025-04-04,C240,Jacket,Clothing,2,101.08,10,181.94,UPI,Delivered
+5142,2025-12-03,C212,Phone Case,Electronics,2,13.66,0,27.32,Card,Returned
+5087,2025-07-18,C229,Headphones,Electronics,4,74.51,10,268.24,UPI,Shipped
+5040,2025-04-12,C206,Notebook,Stationery,2,3.81,20,$6.10,PayPal,Delivered
+5081,2025-07-09,C217,T-Shirt,Clothing,3,16.71,5,47.62,Card,Delivered
+5039,2025-04-09,C227,Office Chair, Furniture ,2,188.88,0,377.76,PayPal,Shipped
+5101,2025-08-08,C215,Jacket,Clothing,1,113.34,0,$113.34,Card,Delivered
+5041,2025-04-13,C221,Headphones,Electronics,4,81.55,0,326.2,UPI,Delivered
+5002,2025-01-06,C215,Running Shoes,Clothing,2,97.13,0,$194.26,PayPal,Delivered
+5003,2025-01-14,C221,Pen Set,Stationery,5,11.14,,52.92,Cash,Delivered
+5085,2025-07-16,C225,Notebook,Stationery,3,4.35,0,$13.05,UPI,Shipped
+5034,2025-03-31,C223,Notebook,Stationery,4,3.85,10,13.86,Card,Delivered
+5138,2025-11-20,C224,Laptop,Electronics,3,828.51,5,2361.25,Card,Delivered
+5137,2025-11-19,C206,Notebook,Stationery,1,3.64,0,3.64,Card,Delivered
+5144,2025-12-12,C229,Desk Lamp,Furniture,2,32.19,,64.38,Card,delivered
+5091,2025-07-26,C236,Desk Lamp,FURNITURE,1,37.31,5,35.44,Card, Delivered 
+5071,2025-06-17,C201,Running Shoes,Clothing,1,86.42,10,77.78,Card,delivered
+5129,29 Oct 2025,C211,Notebook,Stationery,1,4.3,0,4.3,UPI,Delivered
+5008,2025-01-25,C231,Pen Set,Stationery,3,12.38,5,35.28,Card,Returned
+5094,2025-07-28,C234,Desk Lamp,Furniture,4,35.22,5,133.84,Card,DELIVERED
+5023,2025-02-26,C231,Phone Case,Electronics,4,14.27,0,57.08,Cash,Delivered
+5101,2025-08-08,C215,Jacket,Clothing,1,113.34,0,$113.34,Card,Delivered
+5103,2025-08-13,C218,Running Shoes,Clothing,1,89.17,10,80.25,Card,Cancelled
+5045,2025-04-25,C214,Laptop,Electronics,5,791.06,10,3559.77,,Delivered
+5145,2025-12-12,C222,T-Shirt,Clothing,3,19.24,0,$57.72,UPI,shipped
+5132,2025-11-04,C238,Notebook,Stationery,3,3.75,10,10.12,,Delivered
+5051,2025-05-09,C220,Running Shoes,Clothing,2,94.99,5,180.48,UPI,Shipped
+5033,2025-03-29,C239,Headphones,electronics,3,75.28,5,214.55,Card,Delivered
+5037,2025-04-03,C233,Jacket,Clothing,1,107.22,0,107.22,UPI,Shipped
+5107,2025-08-21,C205,Running Shoes,Clothing,4,95.7,0,382.8,PayPal,Shipped
+5128,2025-10-27,C208,Running Shoes,Clothing,4,90.08,10,324.29,Card,Delivered
+5096,2025-08-03,C220,Office Chair,Furniture,1,193.24,0,193.24,UPI,Cancelled
+5069,2025-06-12,C229,Laptop, Electronics ,3,922.69,0,2768.07,Card,Delivered
+5122,2025-10-09,C226,Pen Set,Stationery,1,11.22,0,11.22,UPI,Delivered
+5146,2025-12-13,C226,Jacket,Clothing,3,118.86,10,320.92,UPI,Cancelled
+5109,2025-08-25,C216,Bookshelf,Furniture,1,109.6,0,109.6,UPI,Delivered
+5030,2025-03-21,C234,Desk Lamp,Furniture,3,36.74,0,110.22,PayPal,Cancelled
+5095,2025-07-30,C214,Jacket,Clothing,4,112.33,0,449.32,Cash,Delivered
+5061,2025-05-31,C226,T-Shirt,Clothing,2,18.7,20,29.92,Card,Delivered
+5130,02 Nov 2025,C201,Notebook,Stationery,1,4.28,10,3.85,UPI,Delivered
+5006,2025-01-21,C240,Jacket,Clothing,4,113.79,0,455.16,PayPal,Delivered
+5119,2025-09-25,C240,Phone Case,Electronics,4,13.85,0,55.4,UPI,Delivered
+5090,2025-07-23,C222,Jacket,Clothing,4,101.4,10,365.04,UPI,Delivered
+5134,2025-11-09,C218,Notebook, Stationery ,3,3.8,10,10.26,Card,DELIVERED
+5073,2025-06-23,C211,Bookshelf, Furniture ,4,123.91,0,495.64,Cash,Delivered
+5104,2025-08-14,C237,Laptop,ELECTRONICS,2,807.13,0,1614.26,PayPal,cancelled
+5143,2025-12-10,C207,Office Chair,Furniture,5,195.29,10,878.8,PayPal,Delivered
+5042,2025-04-20,C218,Running Shoes,Clothing,4,85.34,20,273.09,PayPal,DELIVERED
+5035,2025-03-31,C209,Jacket, Clothing ,3,115.98,0,$347.94,Card,Returned
+5148,2025-12-21,C240,Phone Case,ELECTRONICS,3,15.91,5,45.34,UPI,Delivered
+5150,2025-12-24,C225,Laptop,Electronics,1,874.22,5,830.51,PayPal,Delivered
+5093,28 Jul 2025,C238,Jacket,Clothing,1,104.12,5,98.91,Card,Delivered
+5149,2025-12-22,C233,Jacket,Clothing,2,116.15,0,232.3,PayPal,Delivered
+5116,2025-09-16,C205,Notebook,Stationery,3,3.73,0,11.19,Card,Cancelled
+5020,2025-02-22,C201,Desk Lamp,Furniture,1,38.17,,$30.54,,Delivered
+5048,2025-04-26,C231,Jacket,Clothing,1,118.24,0,$118.24,UPI,Delivered
+5076,27 Jun 2025,C234,Bookshelf,Furniture,2,130.2,0,260.4,Card,Delivered
+5050,2025-05-06,C218,Running Shoes,Clothing,5,86.59,0,432.95,Card,Shipped
+5064,2025-06-02,C212,T-Shirt,Clothing,3,19.09,0,57.27,Card,Delivered
+5082,2025-07-09,C227,Desk Lamp,furniture,5,34.43,20,137.72,Card,delivered
+5004,2025-01-16,C239,Desk Lamp,Furniture,2,35.38,5,67.22,UPI,Delivered
+5066,2025-06-07,C220,Office Chair,Furniture,2,188.6,0,377.2,UPI,Cancelled
+5014,2025-02-12,C229,Running Shoes,clothing,3,81.67,0,245.01,Cash,Delivered
+5029,2025-03-13,C217,Bookshelf,Furniture,5,129.4,5,614.65,UPI,Shipped
+5054,2025-05-16,C207,Bookshelf,Furniture,4,111.45,5,423.51,Card,Delivered
+5067,2025-06-09,C240,Jacket,Clothing,1,101.88,,91.69,PayPal,Cancelled
+5043,20 Apr 2025,C234,Pen Set,Stationery,4,11.09,10,39.92,Card,Delivered
+5018,2025-02-17,C226,Headphones,Electronics,1,79.62,5,75.64,Card,Delivered
+5065,2025-06-06,C208,Desk Lamp,Furniture,4,36.51,5,138.74,Card,Delivered
+5141,2025-12-02,C217,T-Shirt,Clothing,5,19.2,10,86.4,Card,Delivered
+5111,2025-09-01,C224,Office Chair,furniture,4,167.26,5,635.59,Cash,SHIPPED
+5074,23 Jun 2025,C210,Headphones,Electronics,2,81.83,,163.66,UPI,delivered
+5117,2025-09-16,C201,Laptop,Electronics,3,813.4,0,2440.2,UPI,Cancelled
+5025,2025-02-27,C219,Running Shoes,Clothing,4,83.96,10,302.26,Cash,Delivered
+5118,2025-09-24,C216,Headphones,Electronics,2,69.8,10,125.64,Card,Shipped
+5024,2025-02-26,C222,T-Shirt,Clothing,4,19.57,,74.37,UPI,Cancelled
+5026,2025-03-05,C207,Pen Set,Stationery,3,10.91,5,31.09,UPI, Cancelled 
+5139,2025-11-26,C223,Office Chair,Furniture,3,180.86,10,488.32,Card,Delivered
+5022,2025-02-24,C209,Desk Lamp,Furniture,1,35.11,0,35.11,UPI,Delivered
+5068,2025-06-11,C224,Desk Lamp,Furniture,1,32.37,5,30.75,Cash,Delivered
+5015,2025-02-13,C231,Pen Set,Stationery,3,12.13,,36.39,Card,Cancelled
+5097,2025-08-03,C222,Phone Case, Electronics ,4,15.31,10,55.12,UPI,DELIVERED
+5115,2025-09-15,C221,Bookshelf,Furniture,5,130.1,0,$650.50,PayPal,Delivered
+5084,2025-07-13,C231,Jacket,clothing,4,112.11,0,448.44,UPI,DELIVERED
+5028,2025-03-08,C207,Jacket,Clothing,1,120.83,5,114.79,Card,Delivered
+5105,17 Aug 2025,C213,Running Shoes,Clothing,4,85.26,20,272.83,Card,Delivered
+5013,04 Feb 2025,C206,Running Shoes,Clothing,3,85.14,0,255.42,Cash,delivered
+5079,2025-07-05,C223,Notebook,Stationery,3,4.11,0,$12.33,Card,Cancelled
+5080,2025-07-07,C226,Pen Set,Stationery,1,11.05,10,9.94,,Delivered
+5147,2025-12-18,C229,Laptop,electronics,5,931.53,20,3726.12,Card,Delivered
+5112,2025-09-10,C220,Running Shoes,Clothing,1,95.84,5,91.05,UPI,Shipped
+5120,2025-09-26,C237,Headphones,Electronics,3,67.82,20,$162.77,Cash,Delivered
+5052,2025-05-12,C219,Phone Case,Electronics,5,16.42,0,82.1,PayPal,delivered
+5046,2025-04-25,C204,T-Shirt,Clothing,1,16.85,10,15.16,PayPal,Delivered
+5083,2025-07-12,C232,Headphones,Electronics,-2,81.99,10,73.79,,Delivered
+5124,14 Oct 2025,C208,Bookshelf, Furniture ,5,122.19,0,610.95,Cash,Delivered
+5135,14 Nov 2025,C217,Running Shoes,Clothing,3,91.28,0,273.84,Card,Delivered
+5058,2025-05-28,C237,Headphones,ELECTRONICS,5,77.66,10,349.47,Card,Delivered
+5123,2025-10-14,C216,Pen Set,Stationery,1,10.93,0,10.93,Card,Returned
+5102,2025-08-12,C221,Phone Case,Electronics,3,16.1,20,38.64,, Delivered 
+5075,2025-06-24,C234,Pen Set, Stationery ,4,11.49,,45.96,UPI,Cancelled
+5005,2025-01-16,C204,Desk Lamp,Furniture,3,32.26,10,$87.10,Cash,Delivered
+5055,2025-05-18,C213,Bookshelf,Furniture,3,108.33,0,324.99,PayPal,Delivered
+5036,01 Apr 2025,C234,Laptop,Electronics,3,877.48,5,2500.82,Card,Delivered
+5012,2025-02-04,C228,T-Shirt,Clothing,4,19.5,0,78.0,UPI,Delivered
+5040,2025-04-12,C206,Notebook,Stationery,2,3.81,20,$6.10,PayPal,Delivered
+5099,2025-08-05,C228,Pen Set,Stationery,4,11.7,0,46.8,UPI,Delivered
+5010,2025-01-29,C213,Headphones,Electronics,4,79.03,0,316.12,UPI,delivered
+5059,2025-05-30,C238,Running Shoes,Clothing,2,83.19,0,166.38,UPI,Delivered
+5072,2025-06-18,C204,Phone Case,Electronics,3,14.97,0,44.91,UPI,Delivered
+5100,2025-08-08,C235,Headphones,Electronics,1,73.89,0,73.89,Card,Returned
+5011,2025-02-03,C231,Bookshelf,furniture,5,110.59,0,$552.95,UPI, Shipped 
+5056,2025-05-21,C208,Laptop,Electronics,2,804.04,5,1527.68,Card,Delivered
+5019,2025-02-18,C214,Jacket,Clothing,2,105.98,,211.96,Card,Delivered
+5049,2025-05-02,C202,Pen Set,Stationery,2,11.27,5,$21.41,UPI,Shipped
+5125,2025-10-15,C201,Jacket,Clothing,3,113.98,5,324.84,Card,Shipped
+5057,2025-05-27,C210,Notebook,Stationery,4,3.71,10,13.36,PayPal,Delivered
+5131,2025-11-03,C225,Notebook,Stationery,2,3.63,20,5.81,,DELIVERED
+5027,2025-03-05,C229,Desk Lamp,Furniture,4,34.55,10,124.38,PayPal,Delivered
+5133,2025-11-07,C228,Laptop,Electronics,4,805.25,5,3059.95,Card,Returned
+5047,2025-04-26,C234,Desk Lamp,Furniture,2,35.7,20,57.12,Card,Delivered
+5044,2025-04-22,C216,Office Chair,Furniture,2,191.92,5,$364.65,,Delivered
+5031,2025-03-21,C237,Desk Lamp,Furniture,5,37.74,10,169.83,Cash,delivered
+5089,2025-07-20,C230,Running Shoes,Clothing,2,81.32,0,162.64,PayPal,Delivered
+5140,2025-11-30,C201,Desk Lamp,FURNITURE,3,32.21,5,$91.80,UPI,DELIVERED
+5073,2025-06-23,C211,Bookshelf, Furniture ,4,123.91,0,495.64,Cash,Delivered
+5077,2025-06-30,C235,Office Chair,Furniture,500,162.89,20,651.56,Cash,Delivered
+5007,2025-01-21,C218,Laptop,electronics,1,812.81,0,812.81,PayPal,DELIVERED
+5088,2025-07-19,C215,Office Chair,Furniture,3,190.25,20,456.6,Cash,Returned
+5127,2025-10-23,C213,Laptop,Electronics,3,819.06,0,2457.18,Card,Delivered
+5063,2025-06-02,C208,Desk Lamp,Furniture,4,32.9,0,131.6,Card,Returned
+5021,2025-02-23,C227,Bookshelf,Furniture,1,114.98,20,91.98,PayPal,Delivered
+5126,2025-10-19,C214,Notebook,stationery,3,3.91,10,10.56,Card,Cancelled
