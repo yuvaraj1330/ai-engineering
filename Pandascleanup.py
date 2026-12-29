@@ -1,3 +1,4 @@
+
 import pandas as pd
 import numpy as np
 
@@ -28,7 +29,7 @@ print(fdata[fdata["discount_pct"].isna() | fdata["payment_method"].isna()])
 fdata.fillna({"discount_pct": fdata["discount_pct"].mean(), "payment_method": "Unknown"}, inplace=True)
 print(fdata[fdata["discount_pct"].isna() | fdata["payment_method"].isna()])
 
-print(fdata.isna().sum())  #print the number of missing values in each column
-
+print(fdata.isna().sum())  
+#print the number of missing values in each column
 
 
